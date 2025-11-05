@@ -1,0 +1,1 @@
+## You can read the blog artilce for this repo here [Create PDF files with Django & Weasyprint](https://malnossi.github.io/blog/django-weasyprint/)
